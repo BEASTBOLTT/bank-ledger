@@ -18,7 +18,7 @@ async function authMiddleware(req, res, next) {
 
     if (isBlacklisted) {
         return res.status(401).json({
-            message: "Unauthorized access, token is invalid"
+            message: "Unauthorized access, token is invalid!!"
         })
     }
 
